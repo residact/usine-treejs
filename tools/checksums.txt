@@ -1,0 +1,2 @@
+0666d9dc40d60fe5b9a45f3fc24f8e6ca87112974bd5de9ca57152aa13d06017 gltfpack-ubuntu.zip
+8e8eb7050e75086cfafeb4ddc0b09c4fe117f529693e611d6fccca1651e913b3 material_maker_1_8_linux.tar.gz

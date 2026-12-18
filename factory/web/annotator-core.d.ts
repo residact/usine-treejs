@@ -1,0 +1,1 @@
+../../../meta-factory/web/annotator-core.d.ts

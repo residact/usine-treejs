@@ -1,0 +1,33 @@
+{
+  // Vérification des types du jeu : tsc --noEmit avec checkJs (JSDoc). Les modules « three », « three/addons/* »
+  // et « rapier » sont mappés sur .tooling (lié à la racine du dépôt par le workspace prepare de l'usine ;
+  // à la racine de l'usine quand on valide le gabarit lui-même, d'où le second chemin).
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "typeRoots": ["../.tooling/node_modules/@types", "../../.tooling/node_modules/@types"],
+    "strict": true,
+    "noEmit": true,
+    "checkJs": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "three": ["../.tooling/node_modules/@types/three", "../../.tooling/node_modules/@types/three"],
+      "three/addons/*": [
+        "../.tooling/node_modules/@types/three/examples/jsm/*",
+        "../../.tooling/node_modules/@types/three/examples/jsm/*"
+      ],
+      "rapier": [
+        "../.tooling/node_modules/@dimforge/rapier3d-compat",
+        "../../.tooling/node_modules/@dimforge/rapier3d-compat"
+      ]
+    }
+  },
+  "include": ["src", "tests"]
+}

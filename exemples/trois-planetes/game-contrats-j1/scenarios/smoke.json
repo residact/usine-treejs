@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"wait_frames": 5},
+    {"expect": "ping", "equals": "pong"},
+    {"wait_until": "ping", "equals": "pong", "timeout": 2},
+    {"wait_until": "frame_count", "min": 10, "timeout": 10},
+    {"screenshot": "smoke"}
+  ]
+}

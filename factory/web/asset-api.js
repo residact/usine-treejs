@@ -1,0 +1,1 @@
+../../../asset-factory/web/asset-api.js

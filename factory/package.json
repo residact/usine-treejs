@@ -1,0 +1,35 @@
+{
+  "name": "three-factory",
+  "private": true,
+  "type": "module",
+  "description": "Usine logicielle durable (pi-durable) : un pilote et des ouvriers Qwen4-35B-A3B construisent un jeu Three.js ticket par ticket.",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "tsx --test tests/*.test.ts",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@earendil-works/chord": "1.10.0",
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-durable": "1.10.0",
+    "@earendil-works/pi-schema": "1.10.0",
+    "@types/qrcode": "^1.5.6",
+    "express": "5.3.0",
+    "marked": "17.0.6",
+    "meta-factory": "file:../../meta-factory",
+    "qrcode": "^1.5.4",
+    "sculta-3d": "0.4.7",
+    "tsx": "4.23.16",
+    "yaml": "2.9.1",
+    "asset-factory": "file:../../asset-factory"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,1 @@
+../../../asset-factory/web/assets.js

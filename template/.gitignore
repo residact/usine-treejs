@@ -1,0 +1,10 @@
+# Liens vers l'outillage partagé de l'usine (sans « / » final : ce sont des liens symboliques)
+/.tooling
+/.bin
+/.cache
+# État local de l'usine pour ce projet (base durable, journaux, rapports)
+/.usine/
+# Scripts d'essai des agents (node --test game/tests/unit/essai.test.js, captures manuelles)
+/game/.tmp/
+.DS_Store
+*.log
